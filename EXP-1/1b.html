@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyperlinks in HTML</title>
+</head>
+<body>
+
+    <h1>Working with Hyperlinks in HTML</h1>
+
+    <!-- Basic Hyperlink -->
+    <h2>Basic Hyperlink</h2>
+    <p>This is a basic hyperlink that links to an external website:</p>
+    <a href="https://www.google.com" target="_blank">Visit Google</a>
+    <p>Click the link above to open Google in a new tab.</p>
+
+    <!-- Hyperlink to a specific section in the same page (Anchor Link) -->
+    <h2>Anchor Link (Same Page)</h2>
+    <p>You can also create links that jump to specific sections on the same page.</p>
+    <a href="#section1">Go to Section 1</a> | 
+    <a href="#section2">Go to Section 2</a>
+
+    <h3 id="section1">Section 1</h3>
+    <p>This is Section 1.</p>
+
+    <h3 id="section2">Section 2</h3>
+    <p>This is Section 2.</p>
+
+    <!-- Hyperlink with Relative Path -->
+    <h2>Hyperlink with Relative Path</h2>
+    <p>If you have multiple pages, you can link between them using relative paths. For example, a link to another page in the same directory:</p>
+    <a href="about.html">About Us</a>
+
+    <!-- Hyperlink to an Email -->
+    <h2>Hyperlink to an Email Address</h2>
+    <p>You can create a link that opens the user's default email client:</p>
+    <a href="mailto:someone@example.com">Send an Email</a>
+
+    <!-- Hyperlink with the target Attribute -->
+    <h2>Using the Target Attribute</h2>
+    <p>The `target="_blank"` attribute causes the link to open in a new tab or window. Below is a link to an external website:</p>
+    <a href="https://www.wikipedia.org" target="_blank">Visit Wikipedia (New Tab)</a>
+
+    <p>The `target="_self"` is the default behavior, meaning the link will open in the same window or tab. You can specify it explicitly if needed.</p>
+    <a href="https://www.wikipedia.org" target="_self">Visit Wikipedia (Same Tab)</a>
+
+</body>
+</html>

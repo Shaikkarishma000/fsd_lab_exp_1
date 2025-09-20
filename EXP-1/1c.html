@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images with Links</title>
+    <style>
+        /* Styling the images */
+        .profile-image {
+            border-radius: 50%;
+            margin: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-image:hover {
+            transform: scale(1.1);
+        }
+
+        /* Align images nicely */
+        .profile-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Click on the Images to Visit Profiles</h1>
+
+    <div class="profile-container">
+        <!-- Your image with link -->
+        <a href="https://www.your-profile-link.com" target="_blank">
+            <img src="your-image-url.jpg" alt="Your Profile" class="profile-image" height="150" width="150">
+        </a>
+        
+        <!-- Your friend's image with link -->
+        <a href="https://www.friend-profile-link.com" target="_blank">
+            <img src="friend-image-url.jpg" alt="Friend's Profile" class="profile-image" height="150" width="150">
+        </a>
+    </div>
+
+</body>
+</html>
